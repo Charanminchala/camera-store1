@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📷 CameraStore — Advanced E-Commerce Platform
 
 A **production-grade, MNC-quality** full-stack e-commerce application for a premium camera store. Built with React, Node.js, Express, and MongoDB.
@@ -310,3 +311,6 @@ MIT — Free for commercial and personal use.
 ---
 
 Made with ❤️ by the CameraStore Team
+=======
+# camera-store1
+>>>>>>> 4450e685425a43c173a49d9692207eb54fe05795
